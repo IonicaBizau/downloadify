@@ -6,7 +6,6 @@ You can see below the API reference of this module.
 Download files and set the extension automatically
 
 #### Params
-
 - **String** `url`: The url to download the file from.
 - **String** `dest`: The destination address.
 
